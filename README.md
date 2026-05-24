@@ -98,5 +98,5 @@ MarketPlace/
 - Cloud deployment
 
 ## 👨‍💻 Author
-Prathamesh Pawar  
+Suraj Cholke
 Java Full Stack Developer
